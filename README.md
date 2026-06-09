@@ -1,4 +1,4 @@
-# PoetryBot
+# Poetry Bot
 
 For the final project, the goal was to create a daily generative poetry Twitter bot. An implementation of various skills and tools were necessary to finalize the product, and a process was undertaken to ensure a quality result. To start off, a concept drawing was sketched to get a clear image of what the bot should look like. The idea was that it would be just like any other bot made on that social media platform, so the content of each post that the bot provides would be the considerable focus of effort. Next was researching references to get a better understanding of how to manage this bot. According to multiple sources, there was a consensus to have written a program in python using the Twitter API. ChatGPT would then take place in conjuring up poems.
 
